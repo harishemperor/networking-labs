@@ -1,9 +1,0 @@
-networking-labs/
-│
-└── 01-Network-Fundamentals/
-    │
-    └── 01-Basic-Connectivity/
-        │
-        ├── Basic-Connectivity.pkt
-        ├── README.md
-        └── topology.png
